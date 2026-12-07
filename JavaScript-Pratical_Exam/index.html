@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Management</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Product Management</h1>
+            <p>Manage your products with ease</p>
+        </header>
+
+        <!-- Product Form -->
+        <section class="form-section">
+            <h2 id="formTitle">Add New Product</h2>
+
+            <form id="productForm">
+
+                <input type="text" id="title"
+                    placeholder="Product Title" required>
+
+                <input type="number" id="price"
+                    placeholder="Product Price" min="0.01"
+                    step="0.01" required>
+
+                <input type="url" id="image"
+                    placeholder="Image URL" required>
+
+                <select id="category" required>
+                    <option value="">Select Category</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Fashion">Fashion</option>
+                    <option value="Home">Home</option>
+                    <option value="Books">Books</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <button type="submit" id="submitBtn">
+                    Add Product
+                </button>
+
+                <button type="button" id="cancelBtn"
+                    class="cancel-btn" hidden>
+                    Cancel Edit
+                </button>
+
+            </form>
+        </section>
+
+        <!-- Search, Filter and Sort -->
+        <section class="controls">
+
+            <input type="text" id="search"
+                placeholder="Search by product title...">
+
+            <select id="filter">
+                <option value="">All Categories</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Fashion">Fashion</option>
+                <option value="Home">Home</option>
+                <option value="Books">Books</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <select id="sort">
+                <option value="">Sort By Price</option>
+                <option value="low">Low to High</option>
+                <option value="high">High to Low</option>
+            </select>
+
+        </section>
+
+        <!-- Product List -->
+        <section>
+            <h2>All Products</h2>
+            <div id="productList" class="product-list"></div>
+        </section>
+
+    </div>
+
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>
